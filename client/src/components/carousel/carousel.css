@@ -1,0 +1,25 @@
+/* .carousel-container {
+  max-width: 900px; /* Adjust based on your design */
+  /* width: 100%;
+  margin: 0 auto;
+  overflow: hidden; Prevents width from expanding */
+/* } */
+
+.carousel {
+  width: 100%;
+}
+
+.carousel-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30%;
+  padding: 10px;
+  background-color: rgb(138, 74, 74);
+}
+
+.carousel-item2{
+  background-color: blue;
+  width: 100%;
+  height: 100%;
+} */

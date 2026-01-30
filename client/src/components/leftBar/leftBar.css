@@ -1,0 +1,20 @@
+.leftBar{
+    height: 100vh;
+    background-color: #08090A;
+    width: 236px;
+    color: #1E2124;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+
+.leftBar .content{
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.leftBar .content .logo hr{
+    border-color: #1E2124;
+}

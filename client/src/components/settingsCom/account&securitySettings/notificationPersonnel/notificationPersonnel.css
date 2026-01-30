@@ -1,0 +1,35 @@
+.notificationPersonnel{
+    background-color: #101010;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px 30px;
+}
+
+.notificationPersonnel h1{
+    font-size: 20px;
+    font-weight: 400;
+    color: #ffffff;
+    text-transform: capitalize;
+}
+
+.itemsPersonnelNotifications{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 80px;
+    row-gap: 20px;
+}
+
+.singleItemPersonnelNotification{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.singleItemPersonnelNotification h3{
+    flex: 1;
+    font-size: 16px;
+    font-weight: 300;
+    color: #CECECE;
+}

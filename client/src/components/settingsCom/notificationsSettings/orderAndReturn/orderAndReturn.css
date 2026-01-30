@@ -1,0 +1,35 @@
+.orderAndReturn{
+    background-color: #101010;
+    border-radius: 20px;
+    border: none;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.orderAndReturn h1{
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.ordersAndReturnNotificationsContent{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 80px;
+    row-gap: 20px;
+}
+
+.singleItemOrderAndReturnNot{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.singleItemOrderAndReturnNot h3{
+    flex: 1;
+    font-size: 16px;
+    font-weight: 300;
+    color: #CECECE;
+}

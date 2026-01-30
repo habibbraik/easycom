@@ -1,0 +1,99 @@
+.menuItems{
+    width: 100%;
+}
+
+.menuItems .content{
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.content .menuItem{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+    width: 100%;
+    cursor: pointer;
+}
+
+.content .menuItem svg{
+    font-size: 16px;
+    color: #6D7880;
+}
+
+.menuItem .item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menuItem .item h3{
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #6D7880;
+}
+
+
+.dropDownProducts {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.3s ease;
+    opacity: 0;
+    transform: translateY('10px');
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dropDownProducts.open {
+    max-height: 200px; /* Adjust height based on content */
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    padding: 0 10px;
+    border-left: 2px solid #6D7880;
+    margin-top: 15px;
+}
+
+.dropDownProducts.open a,
+.dropDownProducts a{
+    padding-left: 20px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: #6D7880;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.dropDownProducts.open a:hover{
+    background-color: #151719;
+}
+
+.menuItem.clicked svg{
+    transform: rotateX(180deg);
+    transition: transform .3s ease-in-out;
+}
+
+.activePath{
+    background-color: #151719;
+}
+
+.menuItem.activePathChild .item h3,
+.menuItem.activePathChild svg{
+    color: #ffffff;
+    background-color: transparent;
+}
+
+.menuItem.nDropD a{
+    text-decoration: dashed;
+}
+
+.item.activePathChild h3{
+    color: #ffffff;
+}

@@ -1,0 +1,177 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .headerTeamInf{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .headerTeamInf input{
+        height: 45px;
+        width: 436px;
+        font-size: 16px;
+        color: #636363;
+        background-color: #101010;
+    }
+
+    .actionsAddingTeamTasks{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .actionsAddingTeamTasks a{
+        height: fit-content;
+        width: fit-content;
+    }
+
+    .actionsAddingTeamTasks a button{
+        height: 45px;
+        padding: 0 30px;
+        border-radius: 100px;
+        border: none;
+        cursor: pointer;
+        transition: .3s ease-in-out;
+        color: #ffffff;
+        text-transform: capitalize;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    #addRole{
+        background-color: #191919;
+        color: #ABA6F8;
+    }
+
+    #addEmployee{
+        background-color: #534AE1;
+    }
+
+    #addRole:hover{
+        background-color: #262626;
+    }
+
+    #addEmployee:hover{
+        background-color: #473ec3;
+    }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .headerTeamInf{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .headerTeamInf input{
+        height: 47px;
+        width: 400px;
+        font-size: 14px;
+        color: #636363;
+        background-color: #101010;
+    }
+
+    .actionsAddingTeamTasks{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .actionsAddingTeamTasks a{
+        height: fit-content;
+        width: fit-content;
+    }
+
+    .actionsAddingTeamTasks a button{
+        height: 47px;
+        padding: 0 30px;
+        border-radius: 100px;
+        border: none;
+        cursor: pointer;
+        transition: .3s ease-in-out;
+        color: #ffffff;
+        text-transform: capitalize;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    #addRole{
+        background-color: #191919;
+        color: #ABA6F8;
+    }
+
+    #addEmployee{
+        background-color: #534AE1;
+    }
+
+    #addRole:hover{
+        background-color: #262626;
+    }
+
+    #addEmployee:hover{
+        background-color: #473ec3;
+    }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    .headerTeamInf{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .headerTeamInf input{
+        height: 67px;
+        width: 537px;
+        font-size: 20px;
+        color: #636363;
+        background-color: #101010;
+    }
+
+    .actionsAddingTeamTasks{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .actionsAddingTeamTasks a{
+        height: fit-content;
+        width: fit-content;
+    }
+
+    .actionsAddingTeamTasks a button{
+        height: 67px;
+        padding: 0 30px;
+        border-radius: 100px;
+        border: none;
+        cursor: pointer;
+        transition: .3s ease-in-out;
+        color: #ffffff;
+        text-transform: capitalize;
+        font-size: 20px;
+        cursor: pointer;
+    }
+
+    #addRole{
+        background-color: #191919;
+        color: #ABA6F8;
+    }
+
+    #addEmployee{
+        background-color: #534AE1;
+    }
+
+    #addRole:hover{
+        background-color: #262626;
+    }
+
+    #addEmployee:hover{
+        background-color: #473ec3;
+    }
+}
